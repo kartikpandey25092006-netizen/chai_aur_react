@@ -25,7 +25,7 @@ function App() {
   const passwordGenerator = useCallback(() => {
     setPassword(generatePassword(length, numbersAllowed, charactersAllowed))
     setCopyStatus('idle')
-  }, [length, numbersAllowed, charactersAllowed])
+  }, [  
 
   const updateLength = (event) => {
     const nextLength = Number(event.target.value)
